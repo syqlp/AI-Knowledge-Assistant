@@ -1,0 +1,35 @@
+﻿Docker入门教程
+
+一、Docker简介
+Docker是容器化平台
+
+二、常用命令
+1. 镜像管理
+   docker pull ubuntu
+   docker images
+   docker rmi image_id
+
+2. 容器管理
+   docker run ubuntu echo hello
+   docker ps
+   docker stop container_id
+   docker rm container_id
+
+3. Dockerfile
+   FROM ubuntu
+   RUN apt update
+   COPY app.py /app/
+   CMD python app.py
+
+三、Docker Compose
+version: '3'
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+  redis:
+    image: redis
+
+四、数据卷
+docker run -v /host/data:/container/data ubuntu

@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+faiss-cpu
+sentence-transformers
+redis
+rank-bm25
+streamlit
+requests
+python-multipart
+prometheus-client
+elasticsearch
+datasets

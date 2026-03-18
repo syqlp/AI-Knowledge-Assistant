@@ -1,0 +1,40 @@
+﻿Python入门教程
+
+一、Python简介
+Python是一种解释型、面向对象的高级编程语言。
+特点：简单易学、免费开源、可移植性强。
+
+二、基础语法
+1. 变量赋值
+   name = "张三"
+   age = 25
+
+2. 条件判断
+   if age >= 18:
+       print("成年人")
+   else:
+       print("未成年人")
+
+3. 循环语句
+   for i in range(5):
+       print(i)
+   while count < 10:
+       print(count)
+
+三、常用库
+1. NumPy：科学计算
+2. Pandas：数据分析
+3. Matplotlib：数据可视化
+4. Requests：网络请求
+
+四、函数定义
+def add(a, b):
+    return a + b
+
+五、类定义
+class Person:
+    def __init__(self, name):
+        self.name = name
+    
+    def say_hello(self):
+        print(f"Hello, {self.name}")

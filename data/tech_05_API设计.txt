@@ -1,0 +1,38 @@
+﻿RESTful API设计规范
+
+一、REST原则
+1. 资源通过URI标识
+2. 使用HTTP方法操作资源
+   GET：获取资源
+   POST：创建资源
+   PUT：更新资源
+   DELETE：删除资源
+
+二、URL设计
+1. 使用名词，不用动词
+   /users  ✓
+   /getUsers ✗
+
+2. 使用复数
+   /users
+   /users/123
+
+3. 层级关系
+   /users/123/orders
+
+三、状态码
+1. 2xx：成功
+   200 OK
+   201 Created
+2. 4xx：客户端错误
+   400 Bad Request
+   404 Not Found
+3. 5xx：服务端错误
+   500 Internal Server Error
+
+四、响应格式
+{
+    "code": 200,
+    "message": "success",
+    "data": {}
+}

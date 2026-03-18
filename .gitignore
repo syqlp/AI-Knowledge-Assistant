@@ -12,12 +12,18 @@ venv/
 models/
 .cache/
 
+## Secrets
+.env
+
 ## Data / vector stores
 data_big/
 vector_store.pkl
 vector_store.pkl.bak
 *.faiss
 *.index
+
+## Logs
+logs/
 
 ## OS / IDE
 .DS_Store

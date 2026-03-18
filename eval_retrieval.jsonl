@@ -1,0 +1,22 @@
+{"query": "试用期多长？", "relevant_sources": ["corp_01_员工手册.txt"]}
+{"query": "公司工作时间是怎样的？", "relevant_sources": ["corp_01_员工手册.txt"]}
+{"query": "员工有哪些薪酬福利？", "relevant_sources": ["corp_01_员工手册.txt"]}
+{"query": "新员工入职需要准备哪些材料？", "relevant_sources": ["corp_01_员工手册.txt"]}
+{"query": "迟到早退怎么算旷工？", "relevant_sources": ["corp_01_员工手册.txt"]}
+{"query": "公司绩效考核有哪些等级？", "relevant_sources": ["corp_05_绩效考核.txt"]}
+{"query": "绩效考核周期是多长时间？", "relevant_sources": ["corp_05_绩效考核.txt"]}
+{"query": "绩效考核的主要指标有哪些？", "relevant_sources": ["corp_05_绩效考核.txt"]}
+{"query": "绩效考核结果会影响哪些方面？", "relevant_sources": ["corp_05_绩效考核.txt"]}
+{"query": "新员工培训有哪些内容？", "relevant_sources": ["corp_04_培训制度.txt"]}
+{"query": "在职员工培训的频率是怎样的？", "relevant_sources": ["corp_04_培训制度.txt"]}
+{"query": "培训结束后是否需要考试？", "relevant_sources": ["corp_04_培训制度.txt"]}
+{"query": "每位员工每年的培训预算是多少？", "relevant_sources": ["corp_04_培训制度.txt"]}
+{"query": "Python 学习入门有哪些建议？", "relevant_sources": ["tech_01_Python入门.txt"]}
+{"query": "Git 常用命令有哪些？", "relevant_sources": ["tech_02_Git指南.txt"]}
+{"query": "如何优化 SQL 查询性能？", "relevant_sources": ["tech_03_SQL优化.txt"]}
+{"query": "Docker 有哪些基本概念？", "relevant_sources": ["tech_04_Docker教程.txt"]}
+{"query": "什么是 API？", "relevant_sources": ["tech_05_API指南.txt"]}
+{"query": "产品有哪些主要功能？", "relevant_sources": ["product_01_功能介绍.txt"]}
+{"query": "如何使用本产品？", "relevant_sources": ["product_02_使用手册.txt"]}
+{"query": "产品售后支持政策是什么？", "relevant_sources": ["product_03_售后服务.txt"]}
+{"query": "产品的隐私政策有哪些内容？", "relevant_sources": ["product_05_用户协议.txt"]}
