@@ -1,0 +1,27 @@
+## Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+## Virtualenvs
+venv/
+.venv/
+
+## Local models / caches
+models/
+.cache/
+
+## Data / vector stores
+data_big/
+vector_store.pkl
+vector_store.pkl.bak
+*.faiss
+*.index
+
+## OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
